@@ -1,0 +1,32 @@
+print("Hello World")
+time complexity ? 
+O(1)
+explanation : Only one operation is performed regardless of input size.
+
+2. for i in range(n):
+    print(i)
+time complexity ? 
+O(n)
+explanation : The loop runs n times.
+
+3. for i in range(n):
+    print(i)
+
+for j in range(n):
+    print(j)
+
+time complexity ? 
+O(n)
+O(n) + O(n) = O(2n)
+Drop constants → O(n)
+
+4. for i in range(n):
+    for j in range(n):
+        print(i, j)
+time complexity ? 
+
+O(n*2)
+explanation : n × n = n²
+
+
+
